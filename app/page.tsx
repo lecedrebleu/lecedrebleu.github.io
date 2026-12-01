@@ -31,6 +31,9 @@ export default function HomePage() {
       <section className="home-hero">
         <div className="home-hero-heading">
           <h1>Le Cèdre bleu</h1>
+          <a className="button button-newsletter" href="#newsletter">
+            S’inscrire à la newsletter →
+          </a>
         </div>
         <div className="home-hero-image">
           <img

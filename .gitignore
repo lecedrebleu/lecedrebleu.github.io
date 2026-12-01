@@ -54,3 +54,6 @@ scripts/.env
 
 
 .parcel-cache
+
+# Claude Code
+.claude/

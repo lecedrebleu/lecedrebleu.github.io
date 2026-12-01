@@ -393,6 +393,17 @@ main {
   max-width: 9ch;
 }
 
+.home-hero-heading .button-newsletter {
+  background: var(--coral);
+  color: var(--ink);
+  justify-self: start;
+  margin-top: 2rem;
+}
+.home-hero-heading .button-newsletter:hover {
+  background: var(--ink);
+  color: var(--surface);
+}
+
 .home-hero-image {
   border-bottom: 1px solid var(--line-strong);
   border-left: 1px solid var(--line-strong);
